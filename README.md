@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/lekhaj2328/LC.Chronicles/tree/master/0125-valid-palindrome) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/lekhaj2328/LC.Chronicles/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/lekhaj2328/LC.Chronicles/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [3884-first-matching-character-from-both-ends](https://github.com/lekhaj2328/LC.Chronicles/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/lekhaj2328/LC.Chronicles/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/lekhaj2328/LC.Chronicles/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lekhaj2328/LC.Chronicles/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [3884-first-matching-character-from-both-ends](https://github.com/lekhaj2328/LC.Chronicles/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
